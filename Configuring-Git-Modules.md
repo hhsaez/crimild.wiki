@@ -23,3 +23,7 @@ When you want to update to a newer version of one of the libraries, cd into the 
     git pull
 
 Then, when you do a git status you should see lib/somelib listed in the modified section. Add that file, commit, and you're up to date. When a collaborator pulls that commit into their repository, they'll see lib/somelib as modified until they run git submodule update again.
+
+# References
+* [StackOverflow discussion](http://stackoverflow.com/questions/7813030/how-can-i-have-linked-dependencies-in-a-git-repo)
+* [Git - Submodules](http://git-scm.com/book/en/Git-Tools-Submodules)
