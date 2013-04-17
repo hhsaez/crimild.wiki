@@ -14,5 +14,5 @@ A geometry node may contain a material component that defines how it should be r
 0. Third pass blurs the Highlights results in a new buffer
 0. Fourth pass renders a quad in the screen combining the Color and the Blurred Highlights in the final image
 
-## Hierarchical effects
+### Hierarchical effects
 * Can we setup a hierarchy of effects? If so, effects should resolve from back to top. In that way, the parent effect won't have access to individual geometries. Instead, it will use the output for its child effects as geometries.
