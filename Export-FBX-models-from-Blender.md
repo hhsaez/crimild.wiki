@@ -6,7 +6,7 @@ Blender v2.74
 * Selected Objects: true
 * Forward: -Z Forward
 * Up: Y Up
-* Apply transform: false
+* Apply transform: false (might be needed depending on the model)
 * Apply Modifiers: true
 * Smoothing: Normals
 * Loose Edges: false
